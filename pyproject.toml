@@ -1,0 +1,11 @@
+[project]
+name = "geo-spatial-chat-qdrant"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "datasets==2.21.0",
+    "python-dotenv>=1.2.1",
+    "qdrant-client>=1.16.1",
+]
