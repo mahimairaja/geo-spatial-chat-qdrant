@@ -1,0 +1,11 @@
+torch
+python-dotenv
+qdrant-client
+fastembed
+streamlit
+folium
+streamlit-folium
+numpy
+pillow
+geopy
+colpali_engine

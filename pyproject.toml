@@ -20,4 +20,6 @@ dependencies = [
     "numpy>=2.2.6",
     "pyproj>=3.7.1",
     "pillow>=11.3.0",
+    "geopy>=2.4.1",
+    "colpali-engine>=0.3.8",
 ]
