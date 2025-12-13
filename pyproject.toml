@@ -1,11 +1,23 @@
 [project]
 name = "geo-spatial-chat-qdrant"
 version = "0.1.0"
-description = "Add your description here"
+description = "Geo-Spatial Chat with Qdrant"
 readme = "README.md"
+authors = [
+    { name = "Mahimai Raja", email = "hello@mahimai.dev" }
+]
 requires-python = ">=3.10"
 dependencies = [
     "datasets==2.21.0",
     "python-dotenv>=1.2.1",
     "qdrant-client>=1.16.1",
+    "fastembed>=0.3.1",
+    "streamlit>=1.32.0",
+    "folium>=0.16.0",
+    "streamlit-folium>=0.19.0",
+    "rasterio>=1.4.3",
+    "torchvision>=0.24.1",
+    "numpy>=2.2.6",
+    "pyproj>=3.7.1",
+    "pillow>=11.3.0",
 ]
