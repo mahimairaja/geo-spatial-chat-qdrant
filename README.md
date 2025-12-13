@@ -2,7 +2,7 @@
 title: Geo Spatial Multi Vector Search
 emoji: 🌍
 colorFrom: yellow
-colorTo: orange
+colorTo: red
 sdk: streamlit
 sdk_version: 1.41.1
 app_file: app.py
