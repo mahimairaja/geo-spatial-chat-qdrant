@@ -9,3 +9,4 @@ numpy==2.2.6
 pillow==11.3.0
 geopy==2.4.1
 colpali_engine==0.3.8
+huggingface_hub==0.36.0

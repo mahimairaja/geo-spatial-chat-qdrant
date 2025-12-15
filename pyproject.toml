@@ -22,4 +22,5 @@ dependencies = [
     "pillow>=11.3.0",
     "geopy>=2.4.1",
     "colpali-engine>=0.3.8",
+    "huggingface-hub>=0.36.0",
 ]
